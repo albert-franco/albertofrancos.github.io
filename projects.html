@@ -1,0 +1,84 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Projects & Reports | Alberto Franco Solís</title>
+  <meta name="description" content="Alberto Franco Solís, Energy &amp; Regional Economist. Input-output modeling, energy, water and agrifood systems.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Lora:wght@500;600&family=Source+Sans+3:wght@400;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css?v=1">
+</head>
+<body>
+  <header class="site-header">
+    <div class="wrap">
+      <a class="brand" href="index.html">Alberto Franco Solís</a>
+      <button class="nav-toggle" aria-expanded="false" aria-controls="site-nav">Menu</button>
+      <nav id="site-nav" aria-label="Main">
+        <ul>
+        <li><a href="index.html">Home</a></li>
+        <li><a href="research.html">Research</a></li>
+        <li><a href="projects.html" aria-current="page">Projects &amp; Reports</a></li>
+        <li><a href="teaching-service.html">Teaching &amp; Service</a></li>
+        <li><a href="more.html">More</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <div class="wrap">
+      <h1 class="page-title">Projects &amp; Reports</h1>
+      <p class="lead">Applied research projects and technical reports on the economic and workforce impacts of energy technologies, carried out at the National Laboratory of the Rockies for the U.S. Department of Energy and other agencies.</p>
+
+      <section>
+        <h2>Technical Reports (Peer-Reviewed)</h2>
+        <ol class="pubs">
+          <li>Bracci, J., Martens, L., Tran, S., Hartmann, K., Fernandes Tomon Avelino, A., <strong>Franco, A.</strong>, Miller, E., Akhtar, S., Simpson, L., Collins, E., Solanki, B., Cary, S., &amp; Nagasawa, K. (2026). <a href="https://docs.nlr.gov/docs/fy26osti/91612.pdf" class="title">Hydrogen infrastructure analysis frameworks for aviation applications</a>. <span class="venue">National Laboratory of the Rockies (NLR)</span>, NLR/TP-5700-91612.</li>
+          <li>Vercellino, R., Mazzone, D., <strong>Franco-Solís, A.</strong>, &amp; Avelino, A. F. T. (2025). <a href="https://www.energy.ca.gov/publications/2025/benefits-associated-projects-and-technologies-supported-clean-transportation" class="title">Projects and Technologies Supported by the Clean Transportation Program: 2023 Analysis</a>. <span class="venue">National Renewable Energy Laboratory (NREL)</span>.</li>
+          <li><strong>Franco-Solís, A.</strong>, Avelino, A. F. T., Zhang, Y. M., Topolski, K., Hale, E., &amp; Scarpitti, C. (2024). <a href="https://doi.org/10.2172/2403474" class="title">Is Clean Hydrogen Production a Good Fit for Questa? Final Economic Impact Results</a>. <span class="venue">National Renewable Energy Laboratory (NREL)</span>.</li>
+        </ol>
+      </section>
+
+      <section>
+        <h2>Selected Research Projects</h2>
+        <ul class="pubs">
+          <li><span class="title">Biomass Utilization Pathways and Economic Impacts in Harney County, Oregon</span>. Economic impacts of forest biomass pathways (briquettes, torrefied briquettes, biochar), with local stakeholder engagement.</li>
+          <li><span class="title">Local Energy Analyses in Northwest Colorado, Southeast Montana and Southeast Utah</span>. County-level economic and workforce impacts of geothermal, wind and solar-hydrogen projects.</li>
+          <li><span class="title">Communities LEAP – Questa, New Mexico</span>. Local, county and state economic impacts of a hydrogen electrolysis and solar facility, and community engagement.</li>
+          <li><span class="title">Geothermal Workforce Assessment</span>. Geothermal module within the WIRED model for power, district heating and cooling, and heat pumps.</li>
+          <li><span class="title">EMPLOY: Environmentally-extended Multi-regional Projection of Lifecycle and Occupational energY futures</span>. Multi-regional input-output modeling of long-term energy scenarios.</li>
+          <li><span class="title">Markets, Resources, and Environmental and Energy Justice (MarkeRs-EEJ)</span>. Economywide impacts of industry-scale CO₂ utilization and sustainable aviation fuels.</li>
+          <li><span class="title">FAA Vertiport Hydrogen Infrastructure Study</span>. Economic and workforce impacts of hydrogen infrastructure at LAX, SFO, PDX and SEA.</li>
+          <li><span class="title">California's Clean Transportation Program</span>. Employment and occupational impacts of projects funded statewide.</li>
+          <li><span class="title">Identifying the key international supply-chain linkages in the output and water consumption growth of the agriculture and food sectors</span>. USDA ERS ASTAR program, 2022–2024 (Co-PI), with Sandy Dall'erba, Claudia V. Montanía and David Bock.</li>
+        </ul>
+      </section>
+
+      <section>
+        <h2>Data</h2>
+        <ol class="pubs">
+          <li>Dall'erba, S., Bock, D., <strong>Franco-Solís, A.</strong>, &amp; Montanía, C. V. (2024). <a href="https://doi.org/10.6084/m9.figshare.25236811.v1" class="title">Trade of agricultural and food commodities</a>. <span class="venue">figshare</span>.</li>
+          <li>Dall'erba, S., Bock, D., <strong>Franco-Solís, A.</strong>, &amp; Montanía, C. V. (2024). <a href="https://doi.org/10.6084/m9.figshare.25236844.v2" class="title">Total amount of water embedded in the trade of agricultural and food commodities</a>. <span class="venue">figshare</span>.</li>
+        </ol>
+      </section>
+    </div>
+  </main>
+
+  <footer class="site-footer">
+    <div class="wrap">
+      <span>&copy; <span id="year"></span> Alberto Franco Solís</span>
+    </div>
+  </footer>
+
+  <script>
+    document.getElementById('year').textContent = new Date().getFullYear();
+    var t = document.querySelector('.nav-toggle'), n = document.getElementById('site-nav');
+    t.addEventListener('click', function () {
+      var open = n.classList.toggle('open');
+      t.setAttribute('aria-expanded', open);
+    });
+  </script>
+</body>
+</html>

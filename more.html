@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>More | Alberto Franco Solís</title>
+  <meta name="description" content="Alberto Franco Solís, Energy &amp; Regional Economist. Input-output modeling, energy, water and agrifood systems.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Lora:wght@500;600&family=Source+Sans+3:wght@400;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css?v=1">
+</head>
+<body>
+  <header class="site-header">
+    <div class="wrap">
+      <a class="brand" href="index.html">Alberto Franco Solís</a>
+      <button class="nav-toggle" aria-expanded="false" aria-controls="site-nav">Menu</button>
+      <nav id="site-nav" aria-label="Main">
+        <ul>
+        <li><a href="index.html">Home</a></li>
+        <li><a href="research.html">Research</a></li>
+        <li><a href="projects.html">Projects &amp; Reports</a></li>
+        <li><a href="teaching-service.html">Teaching &amp; Service</a></li>
+        <li><a href="more.html" aria-current="page">More</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <div class="wrap">
+      <h1 class="page-title">More</h1>
+
+      <section>
+        <h2>Skills</h2>
+        <ul class="plain">
+          <li>I speak English (fluent), Spanish (native), French (intermediate) and Portuguese (basic).</li>
+          <li>I am a proficient user of:
+            <ul>
+              <li>R</li>
+              <li>IMPLAN</li>
+              <li>MATLAB</li>
+              <li>GAMS</li>
+              <li>Python</li>
+              <li>Excel</li>
+            </ul>
+          </li>
+        </ul>
+      </section>
+    </div>
+  </main>
+
+  <footer class="site-footer">
+    <div class="wrap">
+      <span>&copy; <span id="year"></span> Alberto Franco Solís</span>
+    </div>
+  </footer>
+
+  <script>
+    document.getElementById('year').textContent = new Date().getFullYear();
+    var t = document.querySelector('.nav-toggle'), n = document.getElementById('site-nav');
+    t.addEventListener('click', function () {
+      var open = n.classList.toggle('open');
+      t.setAttribute('aria-expanded', open);
+    });
+  </script>
+</body>
+</html>

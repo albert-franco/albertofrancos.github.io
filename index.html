@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Alberto Franco Solís</title>
+  <meta name="description" content="Alberto Franco Solís, Energy &amp; Regional Economist. Input-output modeling, energy, water and agrifood systems.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Lora:wght@500;600&family=Source+Sans+3:wght@400;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css?v=1">
+</head>
+<body>
+  <header class="site-header">
+    <div class="wrap">
+      <a class="brand" href="index.html">Alberto Franco Solís</a>
+      <button class="nav-toggle" aria-expanded="false" aria-controls="site-nav">Menu</button>
+      <nav id="site-nav" aria-label="Main">
+        <ul>
+        <li><a href="index.html" aria-current="page">Home</a></li>
+        <li><a href="research.html">Research</a></li>
+        <li><a href="projects.html">Projects &amp; Reports</a></li>
+        <li><a href="teaching-service.html">Teaching &amp; Service</a></li>
+        <li><a href="more.html">More</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <div class="wrap">
+      <div class="hero">
+        <div class="hero-side">
+        <div class="hero-photo">
+          <img src="img/profile.jpg" alt="Alberto Franco Solís" onerror="this.remove()">
+          <span aria-hidden="true">AF</span>
+        </div>
+          <ul class="social">
+            <li><a href="https://scholar.google.com/citations?user=I38GIpkAAAAJ&amp;hl=en" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3 1 9l11 6 9-4.9V17h2V9L12 3zm-6.5 9.8V16c0 2.2 2.9 4 6.5 4s6.5-1.8 6.5-4v-3.2L12 16.4l-6.5-3.6z"/></svg>Google Scholar</a></li>
+            <li><a href="https://www.linkedin.com/in/alberto-franco-sol%C3%ADs-94671966/" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M20.4 2H3.6C2.7 2 2 2.7 2 3.6v16.8c0 .9.7 1.6 1.6 1.6h16.8c.9 0 1.6-.7 1.6-1.6V3.6c0-.9-.7-1.6-1.6-1.6zM8 19H5V9.5h3V19zM6.5 8.2a1.7 1.7 0 1 1 0-3.5 1.7 1.7 0 0 1 0 3.5zM19 19h-3v-4.6c0-1.1 0-2.5-1.5-2.5S12.8 13 12.8 14.3V19h-3V9.5h2.9v1.3c.4-.8 1.4-1.6 2.9-1.6 3.1 0 3.6 2 3.6 4.7V19z"/></svg>LinkedIn</a></li>
+            <li><a href="https://orcid.org/0000-0001-7916-6094" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="10.5"/><text x="12" y="16" text-anchor="middle" font-size="10.5" font-weight="700" font-family="Arial, sans-serif" fill="#fff">iD</text></svg>ORCID</a></li>
+          </ul>
+        </div>
+        <div>
+          <h1>Alberto Franco Solís</h1>
+          <p class="role">Energy &amp; Regional Economist</p>
+          <p>I am an economist specializing in input-output modeling and regional economics, with a particular focus on the economic, environmental and workforce impacts of energy technologies.</p>
+          <p>Currently, I am a Researcher at the <a href="https://www.nlr.gov/">National Laboratory of the Rockies</a> (NLR, formerly NREL), U.S. Department of Energy, where I specialize in Environmentally Extended Input-Output (EEIO) modeling and analyze the economic and workforce impacts of deploying diverse energy technologies.</p>
+          <p>I have built my expertise across leading institutions, including the Department of Economics at the <a href="https://www.unex.es/">University of Extremadura</a> (Spain), where I was an Assistant Professor, and the <a href="https://real.illinois.edu/">Regional Economics Applications Laboratory (REAL)</a> at the University of Illinois at Urbana-Champaign, where I was a visiting scholar.</p>
+          <div class="actions">
+            <a class="btn btn-primary" href="cv.pdf">Curriculum Vitae (PDF)</a>
+            <a class="btn btn-ghost" href="mailto:alberto.franco@nlr.gov">Contact me</a>
+          </div>
+        </div>
+      </div>
+    </div>
+  </main>
+
+  <footer class="site-footer">
+    <div class="wrap">
+      <span>&copy; <span id="year"></span> Alberto Franco Solís</span>
+    </div>
+  </footer>
+
+  <script>
+    document.getElementById('year').textContent = new Date().getFullYear();
+    var t = document.querySelector('.nav-toggle'), n = document.getElementById('site-nav');
+    t.addEventListener('click', function () {
+      var open = n.classList.toggle('open');
+      t.setAttribute('aria-expanded', open);
+    });
+  </script>
+</body>
+</html>

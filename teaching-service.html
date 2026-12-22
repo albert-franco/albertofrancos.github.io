@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Teaching & Service | Alberto Franco Solís</title>
+  <meta name="description" content="Alberto Franco Solís, Energy &amp; Regional Economist. Input-output modeling, energy, water and agrifood systems.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Lora:wght@500;600&family=Source+Sans+3:wght@400;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css?v=1">
+</head>
+<body>
+  <header class="site-header">
+    <div class="wrap">
+      <a class="brand" href="index.html">Alberto Franco Solís</a>
+      <button class="nav-toggle" aria-expanded="false" aria-controls="site-nav">Menu</button>
+      <nav id="site-nav" aria-label="Main">
+        <ul>
+        <li><a href="index.html">Home</a></li>
+        <li><a href="research.html">Research</a></li>
+        <li><a href="projects.html">Projects &amp; Reports</a></li>
+        <li><a href="teaching-service.html" aria-current="page">Teaching &amp; Service</a></li>
+        <li><a href="more.html">More</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <div class="wrap">
+      <h1 class="page-title">Teaching &amp; Service</h1>
+      <p class="lead">I have experience teaching statistics, econometrics, mathematics and quantitative methods to undergraduate and graduate students.</p>
+
+      <section>
+        <h2>Teaching</h2>
+        <ul class="plain">
+          <li>Official certification from the <a href="https://www.aneca.es/en/aneca">Spanish National Agency for Quality Assessment and Accreditation (ANECA)</a> to qualify as "Titular de Universidad" in Spanish universities.</li>
+          <li>Introduction to Statistics; Statistics and Introduction to Econometrics; and Mathematics for undergraduate students at the <a href="https://www.unex.es/">University of Extremadura</a>, Spain (2010–2023).</li>
+          <li>Quantitative Methods in Social Sciences for graduate students at the <a href="https://www.flacso.edu.py/">Facultad Latinoamericana de Ciencias Sociales (FLACSO)</a>, Paraguay (2021).</li>
+          <li>Co-author of the textbook <em>Teoría y Ejercicios de Matemáticas para la Economía y Empresa</em> (García Maroto Editores, 2021).</li>
+        </ul>
+      </section>
+
+      <section>
+        <h2>Service</h2>
+        <ul class="plain">
+          <li>President of the Extremadura Regional Science Association (AExCR), territorial section of the Spanish Association of Regional Science (AECR), 2020–2023.</li>
+          <li>Member of the Scientific Committee of the Associação Portuguesa para o Desenvolvimento Regional (APDR) Congress, 2025 and 2026.</li>
+          <li>Member of the Scientific Committee of the 62nd European Regional Science Association (ERSA) Congress, 2023.</li>
+          <li>Member of the Review Committee for the Graduate Student Paper Competition, North American Regional Science Council (NARSC), 2022 and 2024.</li>
+          <li>President of the Organizing Committee of the II Seminar for New Academic Researchers (SNAR), 2018.</li>
+        </ul>
+      </section>
+    </div>
+  </main>
+
+  <footer class="site-footer">
+    <div class="wrap">
+      <span>&copy; <span id="year"></span> Alberto Franco Solís</span>
+    </div>
+  </footer>
+
+  <script>
+    document.getElementById('year').textContent = new Date().getFullYear();
+    var t = document.querySelector('.nav-toggle'), n = document.getElementById('site-nav');
+    t.addEventListener('click', function () {
+      var open = n.classList.toggle('open');
+      t.setAttribute('aria-expanded', open);
+    });
+  </script>
+</body>
+</html>
